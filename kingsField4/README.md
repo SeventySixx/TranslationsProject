@@ -2,7 +2,7 @@
 
 New translations of the European (PAL) release of *King's Field IV* in Italian, French, German and Spanish, made from the text of the North American release (*King's Field: The Ancient City*). They are optional files for [Lux Antiqua](https://github.com/SeventySixx/LuxAntiqua), the PC port of the European release.
 
-These are unofficial translations made by enthusiasts. They are not affiliated with or endorsed by FromSoftware, Agetec, Metro3D or Sony Interactive Entertainment. The game and its original text belong to their owners.
+These are unofficial translations created with AI assistance. They are based on the US version of the game. They are not affiliated with or endorsed by FromSoftware, Agetec, Metro3D or Sony Interactive Entertainment. The game and its original text belong to their owners.
 
 ## Files
 
