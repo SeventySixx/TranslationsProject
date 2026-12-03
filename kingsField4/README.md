@@ -55,9 +55,6 @@ The game's menu font has very few accented capitals and lacks some letters (such
 
 The Italian file also fixes the East and West Gate signs, which are swapped on the Italian version of the European disc.
 
-## Status
+## Improvements
 
-- **Italian:** dialogue, menus and signs have been tried in parts in play. No full playthrough has been done yet.
-- **French, German and Spanish:** checked automatically for layout and characters, and only a few menu screens and sign pictures have been looked at. They have **not been tried in play** and have **not been reviewed by native speakers**.
-
-Corrections are welcome. Please say which language it is, where the text appears and what it says now.
+Corrections are welcome via pull requests
